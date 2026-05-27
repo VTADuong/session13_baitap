@@ -25,5 +25,5 @@ for (let i = 0; i < arr.length; i++){
         tongLe = tongLe + arr[i];
     }
 }
-console.log("Tổng số chẵn là", tongChan)
-console.log("Tổng số lẻ là", tongLe);
+alert("Tổng số chẵn là " + tongChan);
+alert("Tổng số lẻ là " + tongLe);
